@@ -9,6 +9,7 @@ __pycache__/
 *.tmp
 
 # IDE / OS
+.cursor/
 .idea/
 .vscode/
 Thumbs.db

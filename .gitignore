@@ -1,0 +1,26 @@
+# Python
+venv/
+venv_*/
+__pycache__/
+*.pyc
+
+# Logs and temp
+*.log
+*.tmp
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Android build artifacts
+android_app/.gradle/
+android_app/**/build/
+android_app/local.properties
+
+# Ignore APKs everywhere by default...
+*.apk
+# ...but keep the root release APK in repo
+!app-release.apk
+

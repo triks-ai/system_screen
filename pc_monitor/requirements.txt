@@ -1,0 +1,4 @@
+# WMI для OpenHardwareMonitor (CPU температура, GPU fallback для не-NVIDIA)
+wmi; sys_platform == "win32"
+
+# pybluez НЕ требуется — используется стандартный socket.AF_BLUETOOTH (Python 3.9+)
